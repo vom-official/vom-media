@@ -9,7 +9,7 @@ Nutzung:
 
 Standard:
   Balken oben 16 % der Höhe, Farbe #0B1114
-  Titel Montserrat Medium, GROSSBUCHSTABEN, mittig, feste Größe, max. 2 Zeilen
+  Titel Montserrat SemiBold, GROSSBUCHSTABEN, mittig, feste Größe, max. 2 Zeilen
   Logo unten rechts, 25 % der Breite, 4 % Randabstand, weiß auf dunklem / schwarz auf hellem Grund
 """
 import argparse
@@ -23,10 +23,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SIZE = 3000
 BAND = round(SIZE * 0.16)
 BAND_COLOR = (11, 17, 20)
-FONT = os.path.join(HERE, "Montserrat-Medium.woff")
-FONT_PX = round(BAND * 0.27)
-TRACKING = 0.06  # Zusatzabstand je Buchstabe, Anteil der Schriftgröße
-LINE_GAP = 0.28
+FONT = os.path.join(HERE, "Montserrat-SemiBold.woff")
+FONT_PX = round(BAND * 0.36)
+TRACKING = 0.05  # Zusatzabstand je Buchstabe, Anteil der Schriftgröße
+LINE_GAP = 0.38
 MAX_TEXT_W = SIZE * 0.86
 LOGO_W = round(SIZE * 0.25)
 MARGIN = round(SIZE * 0.04)
